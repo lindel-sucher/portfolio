@@ -388,3 +388,48 @@ header {
 .contact a:hover {
   color: #c7b73e;
 }
+
+/* ── Group Statement ──────────────────────────── */
+.statement-btn {
+  display: block;
+  margin: -22px auto 36px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: "Forum", serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  color: #111;
+  padding: 4px 8px;
+  transition: color 0.2s ease;
+}
+.statement-btn:hover { color: #c7b73e; }
+
+.statement-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 400; /* above page content, below the toolbar icons (500) */
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.88); /* lower the last number for more transparency */
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+.statement-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.statement-text {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 120px 24px 80px;
+  font-family: "Forum", serif;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #111;
+}
+.statement-text p { margin-bottom: 1.3em; }

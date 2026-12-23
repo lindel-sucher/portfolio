@@ -5,14 +5,21 @@
 const groups = {
   "artifacts-of-healing": {
     title: "Artifacts of Healing",
+    statement: [
+      `This body of work reflects the complexity of existence in a feminine body in a culture of faux-wellness and restrictive attitudes surrounding food, tracing the lineages of these movements to the religious framework from which they grew. Restraint, denial, and suffering were sold to me as virtue, and I counter these understandings through decadent depictions of the body. I consider the relationship between my body, structures of nature, and structures of architecture, weaving together poetry, figuration, and botanical and religious iconography.`,
+      `The human body falls somewhere between a natural construct and a man-made one, and I examine this spectrum, drawing parallels between the natural world and the constructed one. Columns, legs, trunks, an arching doorway, the branching limbs of a tree, a roofline. Within a church, a system of roots, the hips and their curves: these are spaces of shelter and sustenance, sites of devotion.`,
+      `I combine my visual language with buildings found in early Christian art, distorting the plane and creating environments beyond a physical reality, with structures of man and nature interacting whether symbiotically or parasitically, it’s unclear. Childlike illustration places the series in a moment in time, and as the imagery evolves, as does the complexity of the environment, and the subject’s own understanding. Precariously finding comfort, the subject often appears peaceful, though restrained, perhaps finding solace, perhaps conforming to their surroundings.`,
+      `The text in works like <em>Dream Baby</em> or <em>Inherent shelter, regardless comfort (The Garden)</em> operates as a sort of mantra, uttered until it is granted. Poetry and prayer weave together, blurring and receding, often unclear or illegible, just as the inner workings of the heart and the obsessions of the mind. Winding lines bring to mind celtic knots and manuscript marginalia, curves to follow and ponder upon, allowing the mind to wander freely down a meditative–or ruminative–path.`,
+      `I remediate my upbringing within the Catholic church, using iconography and familial practices and materials, like crochet, to acknowledge the cyclical nature in which these habits are inherited, ingrained, and interwoven. Many works reference vernacular Christian art found within households, and while churches–the house of God–are often referenced, the framing of works like <em>Extensions</em>, <em>Potent Detours</em>, and <em>A House in the Shape of a Girl</em> also evoke the domestic spaces in which religious belief and its rituals are fostered.`,
+      `Resisting stiff religious structures through expressive painting and vivid color, succulent and indulgent, I am physically realizing my ideals: the joys of radical self-love and finding my own spiritual understanding of the world. Bridging my understandings of nourishment and physical and mental health with the nature of my adolescence, the work results in an offering to the temple of the body, in artifacts of my own recovery.`
+    ],
     projects: [
       "inherent-shelter",
-      "dream-baby",
       "essential-body",
-      "extensions",
       "consecration",
+      "dream-baby",
       "potent-detours",
-      "devotion",
+      "extensions",
       "a-house-in-the-shape-of-a-girl",
       "unwinding"
     ]
@@ -33,7 +40,7 @@ const groups = {
 
   "studies": {
     title: "Studies",
-    projects: ["lucky-effigy", "anthotypes", "for-sophia", "peonies", "self-portrait", "tulips"]
+    projects: ["lucky-effigy", "anthotypes", "for-sophia", "peonies", "tulips"]
   }
 
   // ADD MORE GROUPS HERE
@@ -44,27 +51,9 @@ const groups = {
 // ─────────────────────────────────────────────────────────────
 
 const projects = {
-"devotion":{
-  title: "Devotion (Manger)",
-  year: "2026",
-  description: "33 x 57 in. Acrylic on canvas.",
-  images: [
-    "images/devotion.jpg"
-  ]
-},
-
-"self-portrait":{
-  title: "Self Portrait in May",
-  year: "2026",
-  description: "18 x 24 in. Acrylic on canvas.",
-  images: [
-    "images/self-portrait.JPG"
-  ]
-},
-
 "lucky-effigy": {
   title: "Lucky Effigy",
-  year: "2026",
+  year: "",
   description: "9 x 12 in. Acrylic on canvas.",
   images: [
     "images/lucky-effigy.JPG"
@@ -73,8 +62,8 @@ const projects = {
 
 "inherent-shelter": {
   title: "Inherent shelter, regardless comfort (The Garden)",
-  year: "2026",
-  description: "24 x 36 in, Acrylic and thread on canvas.",
+  year: "",
+  description: "24 x 36 in. Acrylic and thread on canvas.",
   images: [
     "images/the_garden.JPG",
     "images/the-garden1.JPG",
@@ -84,8 +73,8 @@ const projects = {
 
 "essential-body": {
   title: "Essential Body",
-  year: "2026",
-  description: "8 x 8 in, Acrylic on canvas.",
+  year: "",
+  description: "8 x 8 in. Acrylic on canvas.",
   images: [
     "images/essential_body.jpg"
   ]
@@ -93,8 +82,8 @@ const projects = {
 
 "consecration": {
   title: "Consecration, Lavender Oil",
-  year: "2026",
-  description: "16 x 16 in, Acrylic on canvas.",
+  year: "",
+  description: "16 x 16 in. Acrylic on canvas.",
   images: [
     "images/consecration.JPG"
   ]
@@ -102,8 +91,8 @@ const projects = {
 
 "dream-baby": {
   title: "Dream Baby",
-  year: "2026",
-  description: "19 x 25 in, Dura-lar, acrylic on canvas.",
+  year: "",
+  description: "19 x 25 in. Dura-lar, acrylic on canvas.",
   images: [
     "images/dream-baby.JPG",
     "images/dream-baby1.JPG"
@@ -112,8 +101,8 @@ const projects = {
 
 "potent-detours": {
   title: "Potent Detours",
-  year: "2026",
-  description: "10.5 x 12.5 in, Acrylic on canvas.",
+  year: "",
+  description: "10.5 x 12.5 in. Acrylic on canvas.",
   images: [
     "images/potent-detours.JPG"
   ]
@@ -121,13 +110,13 @@ const projects = {
 
 "extensions": {
   title: "Extensions",
-  year: "2026",
+  year: "",
   description: "Silkscreen monoprint, acrylic, colored pencil on paper.",
   images: [
     "images/extensions.jpg",
     "images/extensions1.JPG",
     "images/extensions-fugitive.JPG",
-    "images/extensions-examine.JPG",
+    "images/extensions-examine.jpg",
     "images/extensions-inhabit.JPG"
   ],
   // Optional: a caption shown beneath each image (same order as images). Use "" for none.
@@ -142,10 +131,10 @@ const projects = {
 
 "a-house-in-the-shape-of-a-girl": {
   title: "A House in the Shape of a Girl",
-  year: "2026",
-  description: "10 x 18 in, Acrylic on canvas.",
+  year: "",
+  description: "Acrylic on canvas.",
   images: [
-    "images/a-house-in-the-shape-of-a-girl.JPG"
+    "images/a-house-in-the-shape-of-a-girl.jpg"
   ]
 },
 
@@ -295,10 +284,52 @@ const projectPage = document.getElementById('project-page');
 let currentGroupId = null;
 
 function showPage(page) {
+  closeStatement();
   [homePage, groupPage, bioPage, projectPage].forEach(p => p.classList.remove('active'));
   page.classList.add('active');
   window.scrollTo(0, 0);
 }
+
+// ─────────────────────────────────────────────────────────────
+// GROUP STATEMENT (overlay + button under the group title)
+// ─────────────────────────────────────────────────────────────
+
+const statementOverlay = document.createElement('div');
+statementOverlay.id = 'statement-overlay';
+statementOverlay.className = 'statement-overlay';
+statementOverlay.setAttribute('aria-hidden', 'true');
+document.body.appendChild(statementOverlay);
+
+const statementBtn = document.createElement('button');
+statementBtn.id = 'statement-btn';
+statementBtn.className = 'statement-btn';
+statementBtn.type = 'button';
+statementBtn.textContent = 'Statement';
+statementBtn.style.display = 'none';
+document.getElementById('group-title-display').insertAdjacentElement('afterend', statementBtn);
+
+function openStatement() {
+  const group = groups[currentGroupId];
+  if (!group || !group.statement) return;
+  statementOverlay.innerHTML =
+    '<div class="statement-text">' +
+    group.statement.map(p => `<p>${p}</p>`).join('') +
+    '</div>';
+  statementOverlay.scrollTop = 0;
+  statementOverlay.classList.add('open');
+  statementOverlay.setAttribute('aria-hidden', 'false');
+}
+
+function closeStatement() {
+  statementOverlay.classList.remove('open');
+  statementOverlay.setAttribute('aria-hidden', 'true');
+}
+
+statementOverlay.addEventListener('click', closeStatement);
+statementBtn.addEventListener('click', openStatement);
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeStatement();
+});
 
 // ─────────────────────────────────────────────────────────────
 // GROUP PAGE
@@ -333,6 +364,10 @@ function openGroup(groupId) {
   });
 
   showPage(groupPage);
+
+  // Statement: button only for groups that have one; opens automatically.
+  statementBtn.style.display = group.statement ? 'block' : 'none';
+  if (group.statement) openStatement();
 }
 
 document.getElementById('group-grid').addEventListener('click', e => {
