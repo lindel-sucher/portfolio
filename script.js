@@ -132,7 +132,7 @@ const projects = {
 "a-house-in-the-shape-of-a-girl": {
   title: "A House in the Shape of a Girl",
   year: "2026",
-  description: "Acrylic on canvas.",
+  description: "19.5 x 12 in. Acrylic on canvas.",
   images: [
     "images/a-house-in-the-shape-of-a-girl.jpg"
   ]
