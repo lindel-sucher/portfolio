@@ -162,7 +162,7 @@ const projects = {
 "for-sophia": {
   title: "For Sophia",
   year: "2026",
-  description: "12 x 12 in. Acrylic on hand-stretched canvas.",
+  description: "12 x 12 in. Acrylic on canvas.",
   images: [
     "images/forsophia.jpg"
   ]
