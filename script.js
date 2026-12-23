@@ -53,7 +53,7 @@ const groups = {
 const projects = {
 "lucky-effigy": {
   title: "Lucky Effigy",
-  year: "",
+  year: "2026",
   description: "9 x 12 in. Acrylic on canvas.",
   images: [
     "images/lucky-effigy.JPG"
@@ -62,7 +62,7 @@ const projects = {
 
 "inherent-shelter": {
   title: "Inherent shelter, regardless comfort (The Garden)",
-  year: "",
+  year: "2026",
   description: "24 x 36 in. Acrylic and thread on canvas.",
   images: [
     "images/the_garden.JPG",
@@ -73,7 +73,7 @@ const projects = {
 
 "essential-body": {
   title: "Essential Body",
-  year: "",
+  year: "2026",
   description: "8 x 8 in. Acrylic on canvas.",
   images: [
     "images/essential_body.jpg"
@@ -82,7 +82,7 @@ const projects = {
 
 "consecration": {
   title: "Consecration, Lavender Oil",
-  year: "",
+  year: "2026",
   description: "16 x 16 in. Acrylic on canvas.",
   images: [
     "images/consecration.JPG"
@@ -91,7 +91,7 @@ const projects = {
 
 "dream-baby": {
   title: "Dream Baby",
-  year: "",
+  year: "2026",
   description: "19 x 25 in. Dura-lar, acrylic on canvas.",
   images: [
     "images/dream-baby.JPG",
@@ -101,7 +101,7 @@ const projects = {
 
 "potent-detours": {
   title: "Potent Detours",
-  year: "",
+  year: "2026",
   description: "10.5 x 12.5 in. Acrylic on canvas.",
   images: [
     "images/potent-detours.JPG"
@@ -110,7 +110,7 @@ const projects = {
 
 "extensions": {
   title: "Extensions",
-  year: "",
+  year: "2026",
   description: "Silkscreen monoprint, acrylic, colored pencil on paper.",
   images: [
     "images/extensions.jpg",
@@ -131,7 +131,7 @@ const projects = {
 
 "a-house-in-the-shape-of-a-girl": {
   title: "A House in the Shape of a Girl",
-  year: "",
+  year: "2026",
   description: "Acrylic on canvas.",
   images: [
     "images/a-house-in-the-shape-of-a-girl.jpg"
